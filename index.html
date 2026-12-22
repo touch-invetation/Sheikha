@@ -10,13 +10,13 @@
 <meta property="og:description" content="شيخة ♡ بنت عدنان المحرزي">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://touch-invetation.github.io/Sheikha/" />
-<meta property="og:image" content="https://touch-invetation.github.io/Sheikha/thumb.jpg" />
-<meta property="og:image:secure_url" content="https://touch-invetation.github.io/Sheikha/thumb.jpg" />
+<meta property="og:image" content="https://touch-invetation.github.io/Sheikha/thumb.jpg?v=5" />
+<meta property="og:image:secure_url" content="https://touch-invetation.github.io/Sheikha/thumb.jpg?v=5" />
 <meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="628" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:image" content="https://touch-invetation.github.io/Sheikha/thumb.jpg" />
+<meta name="twitter:image" content="https://touch-invetation.github.io/Sheikha/thumb.jpg?v=5" />
 <meta name="claude:search" content="دعوة إلكترونية لاستقبال مولودة اسمها شيخة. تفتح بباب أخضر مطرز بالورد تنفك عنده بالونات وتطير فراشات، ثم رسمة محاكة لثلاثة إخوة حول مهد أختهم مع عبارات ترحيب تتبدل واسم المولودة. A web baby girl welcome invitation with an opening door, balloons and butterflies.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lateef:wght@400;500;700&family=Amiri+Quran&display=swap" rel="stylesheet">
@@ -37,6 +37,8 @@ h2{font:700 32px/1.5 'Lateef',serif;color:var(--rose)}
 body.rv .frm{animation:frmin 4.4s cubic-bezier(.45,0,.25,1) .2s forwards}
 @keyframes frmin{0%{opacity:0;transform:translateY(172%) scale(1.6)}18%{opacity:1;transform:translateY(172%) scale(2.2)}58%{opacity:1;transform:translateY(172%) scale(2.2)}100%{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.frm{opacity:1;transform:none}body.rv .frm{animation:none}}
+.snd{position:fixed;left:14px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);z-index:60;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,250,244,.9);box-shadow:0 3px 10px rgba(120,60,80,.18);color:#b84d6e;display:none;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.snd.on{display:flex}.snd svg{width:22px;height:22px}.snd .x{display:none}.snd.muted .x{display:block}.snd.muted .w{display:none}
 </style>
 </head>
 <body class="lock">
@@ -99,6 +101,7 @@ body.rv .frm{animation:frmin 4.4s cubic-bezier(.45,0,.25,1) .2s forwards}
 main{position:relative;height:100svh;overflow:hidden;opacity:0;transition:opacity 1.6s ease}
 body.rv main{opacity:1}
 </style>
+<audio id="aud" src="sheikha_audio.mp3" preload="auto" loop></audio><button class="snd" id="sndb" aria-label="تشغيل أو إيقاف الصوت"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path class="w" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/><path class="x" d="m16 9 6 6m0-6-6 6"/></svg></button>
 <div id="cover" role="button" tabindex="0" aria-label="افتح الهدية">
 <div class="stg"><video class="gv" src="giftv.mp4" poster="gift.jpg" muted playsinline preload="auto" aria-hidden="true"></video><div class="lc"></div><div class="glw"></div><div class="flock"><div class="sb lead" aria-hidden="true" style="left:50%;top:44%;width:17%;animation-delay:0.6s;--fs:0.300s;"><div class="fw v2"><i class="wl"></i><i class="bd"></i><i class="wr"></i></div></div><div class="sb" aria-hidden="true" style="left:42%;top:45%;width:12%;animation-delay:0.85s;--fs:0.315s;"><div class="fw"><i class="wl"></i><i class="bd"></i><i class="wr"></i></div></div><div class="sb" aria-hidden="true" style="left:58%;top:45%;width:12%;animation-delay:0.85s;--fs:0.360s;"><div class="fw v2"><i class="wl"></i><i class="bd"></i><i class="wr"></i></div></div><div class="sb" aria-hidden="true" style="left:38%;top:47%;width:11%;animation-delay:1.1s;--fs:0.300s;"><div class="fw"><i class="wl"></i><i class="bd"></i><i class="wr"></i></div></div><div class="sb" aria-hidden="true" style="left:62%;top:47%;width:11%;animation-delay:1.1s;--fs:0.300s;"><div class="fw v2"><i class="wl"></i><i class="bd"></i><i class="wr"></i></div></div><div class="sb" aria-hidden="true" style="left:46%;top:48%;width:9%;animation-delay:1.35s;--fs:0.360s;"><div class="fw"><i class="wl"></i><i class="bd"></i><i class="wr"></i></div></div><div class="sb" aria-hidden="true" style="left:54%;top:48%;width:9%;animation-delay:1.35s;--fs:0.315s;"><div class="fw v2"><i class="wl"></i><i class="bd"></i><i class="wr"></i></div></div></div></div>
 <p class="hint">اضغطوا لفتح الهدية</p>
@@ -226,7 +229,7 @@ setTimeout(()=>{const sr=se.getBoundingClientRect();se.style.visibility='hidden'
 const t=document.createElement('div');t.className='blt';t.style.width=w+'px';t.style.transformOrigin='50% 20.8%';t.innerHTML=balSVG(b.c1,b.c2,'bt'+i);document.body.appendChild(t);
 t.animate([{transform:'translate('+sx+'px,'+sy+'px) scale('+s0+') rotate(0)'},{transform:'translate('+(sx*.55+dx*.45)+'px,'+(sy*.6+dy*.4-30)+'px) scale('+(s0*.9)+') rotate(-7deg)',offset:.3},{transform:'translate('+dx+'px,'+dy+'px) scale(.85) rotate(6deg)',offset:.55},{transform:'translate('+(lx*.8+dx*.2)+'px,'+(ty-10)+'px) scale(1.03) rotate(-4deg)',offset:.85},{transform:'translate('+lx+'px,'+ty+'px) scale(1) rotate(0)'}],{duration:4000,easing:'ease-in-out',fill:'forwards'}).onfinish=()=>{place();t.remove()}},350+b.d*1000)})};
 let done=false;
-const open=()=>{if(done)return;done=true;cv.classList.add('play');const gv=cv.querySelector('.gv'),D=RM?0:5900;setTimeout(()=>cv.classList.add('lidoff'),RM?0:5050);
+const open=()=>{if(done)return;done=true;try{const au=document.getElementById('aud'),sb=document.getElementById('sndb');au.volume=.85;const pr=au.play();if(pr&&pr.catch)pr.catch(()=>sb.classList.add('muted'));sb.classList.add('on');sb.onclick=e=>{e.stopPropagation();if(au.paused){au.play();sb.classList.remove('muted')}else{au.pause();sb.classList.add('muted')}}}catch(e){}cv.classList.add('play');const gv=cv.querySelector('.gv'),D=RM?0:5900;setTimeout(()=>cv.classList.add('lidoff'),RM?0:5050);
 if(!RM&&gv){try{gv.currentTime=0;const pr=gv.play();if(pr&&pr.catch)pr.catch(()=>{})}catch(e){}}
 setTimeout(()=>{cv.classList.add('open');if(!RM){flockGo();setTimeout(()=>{toBaby();cv.classList.add('fade')},3000)}},D);
 setTimeout(()=>{document.body.classList.add('rv');hearts()},RM?0:D+3100);
